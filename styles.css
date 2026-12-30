@@ -4,19 +4,19 @@
 
 :root {
   color-scheme: light dark;
-  --tinta: light-dark(#13242e, #e8f1f3);
-  --ardosia: light-dark(#3f5763, #a9c0ca);
-  --rota: light-dark(#b00d62, #ff9ccb);
-  --sobre-rota: light-dark(#ffffff, #3a0320);
-  --terra: light-dark(#fbfbf2, #0d1c24);
-  --painel: light-dark(#ffffff, #17303b);
-  --agua: light-dark(#bfe3ee, #113240);
-  --agua-rasa: light-dark(#d3edf4, #173e4e);
-  --agua-linha: light-dark(#9fd0df, #1d4a5c);
-  --ilha: light-dark(#fbfbf2, #29453f);
-  --contorno: light-dark(#a8551b, #c98b5e);
-  --codigo: light-dark(#13242e, #081319);
-  --contato: light-dark(#b00d62, #5e0b38);
+  --tinta: #13242e;
+  --ardosia: #3f5763;
+  --rota: #b00d62;
+  --sobre-rota: #ffffff;
+  --terra: #fbfbf2;
+  --painel: #ffffff;
+  --agua: #bfe3ee;
+  --agua-rasa: #d3edf4;
+  --agua-linha: #9fd0df;
+  --ilha: #fbfbf2;
+  --contorno: #a8551b;
+  --codigo: #13242e;
+  --contato: #b00d62;
   --borda: color-mix(in srgb, var(--tinta) 16%, transparent);
   --borda-campo: color-mix(in srgb, var(--tinta) 62%, transparent);
 
@@ -30,11 +30,48 @@
   --r-m: 10px;
   --r-g: 16px;
   --saida: cubic-bezier(0.23, 1, 0.32, 1);
-  --contato-sombra: light-dark(rgb(19 36 46 / 0.28), rgb(0 0 0 / 0.5));
-  --ambiente-sombra: light-dark(rgb(19 36 46 / 0.14), rgb(0 0 0 / 0.35));
+  --contato-sombra: rgb(19 36 46 / 0.28);
+  --ambiente-sombra: rgb(19 36 46 / 0.14);
+}
+/* Tema escuro em dois lugares: o do sistema e o forçado por data-theme. Mude os dois juntos. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --tinta: #e8f1f3;
+    --ardosia: #a9c0ca;
+    --rota: #ff9ccb;
+    --sobre-rota: #3a0320;
+    --terra: #0d1c24;
+    --painel: #17303b;
+    --agua: #113240;
+    --agua-rasa: #173e4e;
+    --agua-linha: #1d4a5c;
+    --ilha: #29453f;
+    --contorno: #c98b5e;
+    --codigo: #081319;
+    --contato: #5e0b38;
+    --contato-sombra: rgb(0 0 0 / 0.5);
+    --ambiente-sombra: rgb(0 0 0 / 0.35);
+  }
 }
 :root[data-theme="light"] { color-scheme: light; }
-:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --tinta: #e8f1f3;
+  --ardosia: #a9c0ca;
+  --rota: #ff9ccb;
+  --sobre-rota: #3a0320;
+  --terra: #0d1c24;
+  --painel: #17303b;
+  --agua: #113240;
+  --agua-rasa: #173e4e;
+  --agua-linha: #1d4a5c;
+  --ilha: #29453f;
+  --contorno: #c98b5e;
+  --codigo: #081319;
+  --contato: #5e0b38;
+  --contato-sombra: rgb(0 0 0 / 0.5);
+  --ambiente-sombra: rgb(0 0 0 / 0.35);
+}
 
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }

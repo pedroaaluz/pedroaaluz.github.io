@@ -28,6 +28,11 @@ Abra <http://localhost:4180>.
 | `DESIGN.md` | A direção visual: o que cada cor faz, o que se move e o que não entra |
 | `fontes/` | Overpass e Overpass Mono, sob a licença OFL |
 
+## Ao mudar `styles.css` ou `main.js`
+
+Troque também o código depois de `?v=` no `index.html`. Sem isso, quem já visitou a página recebe o
+texto novo com o estilo antigo, que ficou guardado no navegador.
+
 ## Antes de mudar a aparência
 
 Leia o `DESIGN.md`. Cor nova entra lá primeiro, com contraste conferido nos dois temas:
